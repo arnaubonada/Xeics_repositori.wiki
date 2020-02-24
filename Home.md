@@ -1,4 +1,4 @@
-Xeics
+# Xeics Studio
 
 #  Game title
 #
