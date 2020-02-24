@@ -1,13 +1,13 @@
 # Xeics Studio
 
-# Game title
+## Game title
 
 ![Pengo](https://4.bp.blogspot.com/-RR4NQGFyuSI/Ujd58Zk4N3I/AAAAAAAAC3w/2OuYEn6vbwE/s1600/pengo.jpg)
 _Pengo logo_
 
 ![Pengo Game](https://upload.wikimedia.org/wikipedia/en/thumb/5/56/ARC_Pengo_%28Act_2%29.png/220px-ARC_Pengo_%28Act_2%29.png)
 
-# Team members
+## Team members
 **Arnau Bonada**
 * _Managment_
 * **Github**: [arnaubonada](https://github.com/arnaubonada)
