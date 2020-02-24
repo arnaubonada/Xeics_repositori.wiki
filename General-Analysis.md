@@ -11,3 +11,5 @@
 * [Pac-Boy & mouse](https://www.mobygames.com/game/pacboy-mouse) is an arcade game published by Watara in 1992. It is a very similar game to Pengo, the player controls a boy in a maze made of blocks which can be pushed to kill the mice. The objective is to use these blocks to crush all the mice on the level. You can also kick the walls like in Pengo, in order to stun any mice next to that wall.
 
 ![Pac-Boy & mouse](https://www.mobygames.com/images/shots/s/599615-pacboy-mouse-supervision-screenshot-crushing-some-mice.jpg)
+
+![Pac_boy & mouse game](https://giantbomb1.cbsistatic.com/uploads/scale_small/16/164924/2961339-6713498855-PacBo.jpg)
