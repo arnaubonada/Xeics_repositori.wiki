@@ -1,4 +1,4 @@
-Welcome to the Xeics_repositori wiki!
+Xeics
 
 ### Game title
 ***
