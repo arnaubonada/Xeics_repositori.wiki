@@ -21,5 +21,5 @@ _Pengo logo_
 * **Github**: [MaxLlovera](github.com/MaxLlovera)
 
 **Arnau Ustrell**
-* _Art_
+* _Art/Design_
 * **Github**: [ArnauUstrell](github.com/ArnauUstrell)
