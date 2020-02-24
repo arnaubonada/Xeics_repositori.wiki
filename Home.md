@@ -16,15 +16,15 @@ Pengo is an Arcade game developed by [Coreland (Banpresto)](https://en.wikipedia
 
 **Andreu Landa**
 * _Q&A_
-* **Github**: [Landama01](github.com/Landama01)
+* **Github**: [Landama01](https://github.com/Landama01)
 
 **Max Llovera**
 * _Code_
-* **Github**: [MaxLlovera](github.com/MaxLlovera)
+* **Github**: [MaxLlovera](https://github.com/MaxLlovera)
 
 **Arnau Ustrell**
 * _Art/Design_
-* **Github**: [ArnauUstrell](github.com/ArnauUstrell)
+* **Github**: [ArnauUstrell](https://github.com/ArnauUstrell)
 
 ## Index
 1.[Home](https://github.com/arnaubonada/Xeics_repositori/wiki) 
