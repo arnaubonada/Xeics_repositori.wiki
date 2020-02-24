@@ -1,2 +1,1 @@
-1.Home
-2.Game Analysis
+[Home](https://github.com/arnaubonada/Xeics_repositori.wiki.git)
