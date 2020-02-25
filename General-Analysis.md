@@ -8,7 +8,7 @@
 
 ![Kitten Kaboodle](https://s.uvlist.net/717/screenshot/Kitten%20Kaboodle%20(Arcade).jpg)
 
-* [Pac-Boy & mouse](https://www.mobygames.com/game/pacboy-mouse) is an arcade game published by Watara in 1992. It is a very similar game to Pengo, the player controls a boy in a maze made of blocks which can be pushed to kill the mice. The objective is to use these blocks to crush all the mice on the level. You can also kick the walls like in Pengo, in order to stun any mice next to that wall.
+* [Pac-Boy & mouse](https://www.mobygames.com/game/pacboy-mouse) is an arcade game published by [Watara](https://en.wikipedia.org/wiki/Watara_Supervision) in 1992. It is a very similar game to Pengo, the player controls a boy in a maze made of blocks which can be pushed to kill the mice. The objective is to use these blocks to crush all the mice on the level. You can also kick the walls like in Pengo, in order to stun any mice next to that wall.
 
 ![Pac-Boy & mouse](https://www.mobygames.com/images/shots/s/599615-pacboy-mouse-supervision-screenshot-crushing-some-mice.jpg)
 
