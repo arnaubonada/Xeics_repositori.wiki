@@ -9,7 +9,6 @@ If you hit a Sno-Bee without being stunned, you will lose one life, and you star
 If you want to move an ice block, you must press the button when you are in front of a block, and if there isn’t another block behind it, you will push it, but if there is another block behind the block you pushed, you will break it. The same happens with diamond blocks.
 
 ![Diamond](https://protipoftheday.com/sites/default/files/pengo_diamonds3.png)
- 
 _Lining up diamonds_
 
 To get extra points, the player can line up all diamond blocks or kill all Sno-Bees in less than 60 seconds. If you choose to align all diamonds blocks, you will also stun all Sno-Bees in the screen and you will also break all Sno-Bees eggs. Whenever you destroy, more than one Sno-Bee with just one block, you will get extra points.
