@@ -31,12 +31,15 @@ _Front cover Pac-Boy & mouse_
 The original Pengo game was realased in Arcades:
 * Vertical Oriented
 * Raster graphics, standard resolution 224x288 (vertical)
-* CPU : Z80
+* CPU : Zilog Z80
 * Number of simultaneous players: 1
 * Maximum number of players: 2, alternating with player 1
+* Memory: 32kB (cartridge)
 
 ![Arcade pengo](https://www.arcade-museum.com/images/118/1181242143157.jpg)
 
 Controls:
 * Joystick: 4-way(up, down, left, right)
 * Buttons: 1 (push)
+
+## History of the game
