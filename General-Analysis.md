@@ -13,3 +13,7 @@
 ![Pac-Boy & mouse](https://www.mobygames.com/images/shots/s/599615-pacboy-mouse-supervision-screenshot-crushing-some-mice.jpg)
 
 ![Pac_boy & mouse game](https://giantbomb1.cbsistatic.com/uploads/scale_small/16/164924/2961339-6713498855-PacBo.jpg)
+
+* As Pengo, [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) is a maze chase video game where the player controls the main character through an enclosed maze. The objective of Pac-Man is to eat all the balls in the maze and avoid the ghosts. If the character makes contact with a ghost, he will lose a life. You can eat the ghosts for extra points when picking the “power pellets” placed at the four corners of the maze.
+
+![Pac-Man](https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/nes_5/H2x1_NES_PacMan_image1600w.jpg)
