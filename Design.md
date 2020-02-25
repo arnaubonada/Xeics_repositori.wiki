@@ -12,7 +12,7 @@ To get extra points, the player can line up all diamond blocks or kill all Sno-B
 
 
 |Seconds | Points|
-|--------|-------|
+|--------|------:|
 |From 00 to 19 | 5000|
 |From 20 to 29 | 2000|
 |From 30 to 39 | 1000|
