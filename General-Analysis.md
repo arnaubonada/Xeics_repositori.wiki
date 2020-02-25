@@ -1,3 +1,5 @@
+![Pengo title](https://cdn.shopify.com/s/files/1/1125/0582/products/Pengo-Rare-Type-Marquee-by-Sega.psd-me_480x480.jpg?v=1539719787)
+
 ## Genre
 [Pengo](https://en.wikipedia.org/wiki/Pengo_(video_game)) is considered a classic Top-down prespective maze game. A maze game is described as a game which it’s playing field is a maze, where the player has to act quickly to escape and defeat monsters (Sno-Bees), solve the level within a time limit and with the highest score possible.
 
@@ -24,3 +26,17 @@ _Front cover Pac-Boy & mouse_
 
 ![Pac-Man](https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/nes_5/H2x1_NES_PacMan_image1600w.jpg)
 
+## Technical profile
+
+The original Pengo game was realased in Arcades:
+* Vertical Oriented
+* Raster graphics, standard resolution 224x288 (vertical)
+* CPU : Z80
+* Number of simultaneous players: 1
+* Maximum number of players: 2, alternating with player 1
+
+![Arcade pengo](https://www.arcade-museum.com/images/118/1181242143157.jpg)
+
+Controls:
+* Joystick: 4-way(up, down, left, right)
+* Buttons: 1 (push)
