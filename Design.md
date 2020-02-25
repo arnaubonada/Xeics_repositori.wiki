@@ -6,6 +6,10 @@ This game have 16 acts, and if you pass the last act, the game will return to th
 
 To kill Sno-Bees, you can push the ice blocks to smash them, or you can also hit the wall and if there is a Sno-Bee next to the side of the wall that you hit, it will get stunned and you must walk above him to kill him. Don’t forget that Sno-bees can break ice blocks too.
 If you hit a Sno-Bee without being stunned, you will lose one life, and you start game with 4 lifes.
+
+![Losing one life] (https://thumbs.gfycat.com/LastingOrdinaryCuckoo-size_restricted.gif)
+_Pengo losing one life_
+
 If you want to move an ice block, you must press the button when you are in front of a block, and if there isn’t another block behind it, you will push it, but if there is another block behind the block you pushed, you will break it. The same happens with diamond blocks.
 
 ![Diamond](https://protipoftheday.com/sites/default/files/pengo_diamonds3.png)
