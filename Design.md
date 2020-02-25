@@ -11,20 +11,14 @@ If you want to move an ice block, you must press the button when you are in fron
 To get extra points, the player can line up all diamond blocks or kill all Sno-Bees in less than 60 seconds. If you choose to align all diamonds blocks, you will also stun all Sno-Bees in the screen and you will also break all Sno-Bees eggs. Whenever you destroy, more than one Sno-Bee with just one block, you will get extra points.
 
 
-Seconds
-Points
-From 00 to 19
-5000
-From 20 to 29
-2000
-From 30 to 39
-1000
-From 40 to 49
-500
-From 50 to 59
-10
-60 and over
-No bonus
+|Seconds | Points|
+|--------|-------|
+|From 00 to 19 | 5000|
+|From 20 to 29 | 2000|
+|From 30 to 39 | 1000|
+|From 40 to 49 | 500|
+|From 50 to 59 | 10|
+|60 and over | No bonus|
 
 
 If only left one Sno-Bee in screen, after 12 seconds, if you don’t kill him, it will run away. 
