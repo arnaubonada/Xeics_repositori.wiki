@@ -5,7 +5,7 @@ In this game, the player controls a penguin called Pengo. the controls are simpl
 This game have 16 acts, and if you pass the last act, the game will return to the act 1 but you will keep the score. As you pass the acts, the enemies, called Sno-Bees, will change their color and they will become fastest. There are Sno-Bees’ eggs that are hidden in the ice blocks and they will hatch at any time.
 
 ![Gameplay](https://thumbs.gfycat.com/EagerBaggyHorseshoecrab.webp)
-_Short pPengo gameplay_
+_Short Pengo gameplay_
 
 To kill Sno-Bees, you can push the ice blocks to smash them, or you can also hit the wall and if there is a Sno-Bee next to the side of the wall that you hit, it will get stunned and you must walk above him to kill him. Don’t forget that Sno-bees can break ice blocks too.
 If you hit a Sno-Bee without being stunned, you will lose one life, and you start game with 4 lifes.
