@@ -8,6 +8,7 @@ To kill Sno-Bees, you can push the ice blocks to smash them, or you can also hit
 If you hit a Sno-Bee without being stunned, you will lose one life, and you start game with 4 lifes.
 
 ![Losing one life](https://thumbs.gfycat.com/LastingOrdinaryCuckoo-size_restricted.gif)
+
 _Pengo losing one life_
 
 If you want to move an ice block, you must press the button when you are in front of a block, and if there isn’t another block behind it, you will push it, but if there is another block behind the block you pushed, you will break it. The same happens with diamond blocks.
