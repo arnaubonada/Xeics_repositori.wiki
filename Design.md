@@ -1,1 +1,30 @@
 Design
+
+## Gameplay
+In this game, the player controls a penguin called Pengo. the controls are simple, a 4 position joystick and a button, using the joystick you can go up, down, to the left and to the right, and pressing the button, you can break ice blocks or you can move them.
+This game have 16 acts, and if you pass the last act, the game will return to the act 1 but you will keep the score. As you pass the acts, the enemies, called Sno-Bees, will change their color and they will become fastest. There are Sno-Bees’ eggs that are hidden in the ice blocks and they will hatch at any time.
+
+To kill Sno-Bees, you can push the ice blocks to smash them, or you can also hit the wall and if there is a Sno-Bee next to the side of the wall that you hit, it will get stunned and you must walk above him to kill him. Don’t forget that Sno-bees can break ice blocks too.
+If you hit a Sno-Bee without being stunned, you will lose one life, and you start game with 4 lifes.
+If you want to move an ice block, you must press the button when you are in front of a block, and if there isn’t another block behind it, you will push it, but if there is another block behind the block you pushed, you will break it. The same happens with diamond blocks.
+
+To get extra points, the player can line up all diamond blocks or kill all Sno-Bees in less than 60 seconds. If you choose to align all diamonds blocks, you will also stun all Sno-Bees in the screen and you will also break all Sno-Bees eggs. Whenever you destroy, more than one Sno-Bee with just one block, you will get extra points.
+
+
+Seconds
+Points
+From 00 to 19
+5000
+From 20 to 29
+2000
+From 30 to 39
+1000
+From 40 to 49
+500
+From 50 to 59
+10
+60 and over
+No bonus
+
+
+If only left one Sno-Bee in screen, after 12 seconds, if you don’t kill him, it will run away. 
