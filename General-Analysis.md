@@ -16,9 +16,7 @@ _Kitten Kaboodle in-game screenshot_
 
 * [Pac-Boy & mouse](https://www.mobygames.com/game/pacboy-mouse) is an arcade game published by [Watara](https://en.wikipedia.org/wiki/Watara_Supervision) in 1992. It is a very similar game to Pengo, the player controls a boy in a maze made of blocks which can be pushed to kill the mice. The objective is to use these blocks to crush all the mice on the level. You can also kick the walls like in Pengo, in order to stun any mice next to that wall.
 
-![Pac-Boy & mouse](https://www.mobygames.com/images/shots/s/599615-pacboy-mouse-supervision-screenshot-crushing-some-mice.jpg)
-
-![Pac_boy & mouse game](https://giantbomb1.cbsistatic.com/uploads/scale_small/16/164924/2961339-6713498855-PacBo.jpg)
+![Pac_boy & mouse game](https://giantbomb1.cbsistatic.com/uploads/scale_small/16/164924/2961339-6713498855-PacBo.jpg) ![Pac-Boy & mouse](https://www.mobygames.com/images/shots/s/599615-pacboy-mouse-supervision-screenshot-crushing-some-mice.jpg)
 
 _Front cover Pac-Boy & mouse_
 
@@ -54,12 +52,10 @@ After the arcade classic was received well by audiences, Sega ported the game to
 ![Atari 2600 version](https://segaretro.org/images/thumb/e/e8/Pengo_Atari2600_US_Silver_Box_Front.jpg/176px-Pengo_Atari2600_US_Silver_Box_Front.jpg)
 _Atari 2600 version_
 
-![Sega game gear](https://www.doctortronic.com/7261-large_default/reparacion-sega-game-gear.jpg)
+![Sega game gear](https://www.doctortronic.com/7261-large_default/reparacion-sega-game-gear.jpg) ![Game gear cart](https://segaretro.org/images/thumb/8/83/Pengo_gg_eu_cart.jpg/236px-Pengo_gg_eu_cart.jpg)
 
-_Sega Game Gear_
-![Game gear cart](https://segaretro.org/images/thumb/8/83/Pengo_gg_eu_cart.jpg/236px-Pengo_gg_eu_cart.jpg)
+_Sega Game Gear and game cart_
 
-_Game Gear Cart_
 
 A handful of Pengo clones also came out in the early 1980’s, such as Pengi for the BBC Micro and Don’t Pull by Capcom that was based on Pengo, but none of them became as popular as the original title.
 
