@@ -46,10 +46,12 @@ Controls:
 
 Pengo was originally released in 1982, and it was the second game in arcade history to feature animated interludes. Pengo was authored by Coreland (now goes by the name Banpresto) and published and distributed by Sega.
 
-![Pengo interlude](file:///D:/UNI/Pengo%20captura.JPG)
-
 After the arcade classic was received well by audiences, Sega ported the game to the Commodore 64, Atari 64, Atari 2600 and other home gaming systems, and also to the handheld video game console Sega Game Gear, where Pengo was one of the three launch titles for the system in Japan.
+![Sega game gear](https://upload.wikimedia.org/wikipedia/commons/5/5a/Sega-Game-Gear-FR.jpg)
+_Sega Game Gear_
 
 A handful of Pengo clones also came out in the early 1980’s, such as Pengi for the BBC Micro and Don’t Pull by Capcom that was based on Pengo, but none of them became as popular as the original title.
 
 The only official sequel to Pengo is Pepenga Pengo created by Atari in 1995. And two updated versions of the original, including a 3D version were released in the 2000’s
+![Pepenga pengo](https://lh3.googleusercontent.com/proxy/43-sxQ_xGSib2jY3hH7zXzvIsBFOpiCSjxi7q1_IRivgdvvDCYVDwCLJnCv7vos6MHb9z45o1nPMbEeIehwSNYO37M3z-xZ4boBcFhmeOL0xkUVZ74MMwzYjrc1lyF4vIEz0_j2h)
+_Pepenga Pengo screenshot_
