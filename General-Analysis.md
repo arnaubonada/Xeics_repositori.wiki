@@ -45,7 +45,7 @@ Controls:
 ## History of the game
 
 Pengo was originally released in 1982, and it was the second game in arcade history to feature animated interludes. Pengo was authored by Coreland (now goes by the name Banpresto) and published and distributed by Sega.
-![Pengo Animated Interludes](https://segaretro.org/images/3/31/Pengo_intro.png)
+![Pengo captura](https://user-images.githubusercontent.com/61042419/75441340-cc248f00-595d-11ea-872a-0840e9d47ac5.JPG)
 
 _Pengo animated interludes_
 
