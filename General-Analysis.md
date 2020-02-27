@@ -50,9 +50,11 @@ _Pengo animated interludes_
 After the arcade classic was received well by audiences, Sega ported the game to the Commodore 64, Atari 64, Atari 2600 and other home gaming systems, and also to the handheld video game console Sega Game Gear, where Pengo was one of the three launch titles for the system in Japan.
 
 ![Atari 2600 version](https://segaretro.org/images/thumb/e/e8/Pengo_Atari2600_US_Silver_Box_Front.jpg/176px-Pengo_Atari2600_US_Silver_Box_Front.jpg)
+
 _Atari 2600 version_
 
 ![Sega game gear](https://www.doctortronic.com/7261-large_default/reparacion-sega-game-gear.jpg) ![Game gear cart](https://segaretro.org/images/thumb/8/83/Pengo_gg_eu_cart.jpg/236px-Pengo_gg_eu_cart.jpg)
+
 
 _Sega Game Gear and game cart_
 
