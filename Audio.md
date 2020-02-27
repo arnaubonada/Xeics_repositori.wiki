@@ -13,14 +13,19 @@ Later, the second version has a different game main theme:
 
 At the start of a new act:
 * [Act start](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Act%20Start.mp3)
+
 Drowing the maze for the new act:
 * [Drowing maze](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Drawing%20Maze.mp3)
+
 At the end of the act:
 * [Act clear](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Act%20Clear.mp3)
+
 Bonus Points:
 * [Counting Bonus Points](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Counting%20Bonus%20Points.mp3)
+
 During the intermissions:
 * [Intermission](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Intermission.mp3)
+
 At the end, when you have to enter your name to save your score:
 * [Name Entry](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Name%20Entry.mp3)
 
