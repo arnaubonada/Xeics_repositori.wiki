@@ -18,6 +18,7 @@ At the start of a new act:
 
 Drowing the maze for the new act:
 * [Drowing maze](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Drawing%20Maze.mp3)
+
 ![Maze drowing](https://lh3.googleusercontent.com/proxy/RJ3zC88Eh6KXAQ1FMgJFbE_vvkXbq1wy0Qux7QJQB0yyfAiWfJO0S6Q7Pu_GcuIlQ-1Niy2Rl4I6_Md-0dLSqU8Dqo-cfLgJjxu3WDqDP7X4Z4_c6vfgg0bjFr9FVGVdnaABqqI6zu6E)
 
 _Maze Drowing_
@@ -35,6 +36,7 @@ At the end, when you have to enter your name to save your score:
 * [Name Entry](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Name%20Entry.mp3)
 
 ![Enter name](https://retropie.org.uk/forum/assets/uploads/files/1566167855996-pengo-22910-tuncay.png)
+
 _Name Entery screen_
 
 ## Game Sound Effects
