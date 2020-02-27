@@ -1,1 +1,87 @@
 UI
+STARTING SCREENS:
+
+When the player enters the game, the first screen it can see is a video firstly composed by the SEGA logo and a bit of information about the game.At the top, it appears the actual score and the highest score. At the middle of the screen there is some information about the game: the title PENGO, the objective of the game “SQUASH THE SNO-BEES”,  and the main components that the game includes; “ICE BLOCK” and “DIAMOND BLOCK”.
+Suddenly, the main character, PENGO, and some SNO-BEES appears and write a big and green “PENGO” in replacement the objective of the game.
+
+![](file:///C:/Users/arnau/Desktop/PENGO/pantalla%20principal%20pengo.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+After that, there is a video that, in an icy landscape (set to the Antartic) with a sky that’s always changing his colors in a low saturation spectrum of colors, Pengo and his friends are slipping away from the SNO-BEES.
+
+
+Just after that video, the main menu shows up. It is very similar than the first screen in the game, but it have some differences in the middle part, and in the logo, that it had changed to a smaller white “SEGA” followed by the year “1982”. 
+The middle part is composed by five different lines that includes: a green “P U S H”, a “START BUTTON” which letter N is being bounced by Pengo like a Basket ball, a yellow “1 PLAYER ONLY”, an information about player’s credits and finally a yellow “BONUS FOR 30000 PTS.”.
+
+
+
+
+
+When start button is pressed…
+
+IN GAME SCREENS:
+Before starting to play, it appears the creation of the map with a short video. All the video is composed by three parts. At the top, there are the same that in the previous screens; the Highest Score and the score of the players. But, it has been added three Pengo on the left that each penguin represents a life.
+On the bottom, there are the information about the act what is being played and the “SEGA” logo.
+And the last part; on the other part of the screen, there is a box that is filled by blue SNO-BEE eggs.
+
+
+In the part where are the eggs, a series of paths are formed (where Pengo can moves), and then Pengo appears. Finally, three of the eggs are converted to ice blocks and from another three eggs, three bees are born.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In the case that you died one time but you still have lifes, it appears a black screen with the message: “PLAYER 1”, “READY”, that introduces the player to the next tried.
+In the case that the player win a game, it appears a list of the possible points that the player could win and the time take it on the game played.
+
+
+In the case that the player losses, it appears a small box where it says: “PLAYER 1”, “GAME OVER”. And then, it can see another screen with the following message: “THANKS FOR PLAYING. TRY ONCE MORE!”
+
+
+
+
