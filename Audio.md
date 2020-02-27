@@ -19,7 +19,7 @@ At the start of a new act:
 Drowing the maze for the new act:
 * [Drowing maze](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Drawing%20Maze.mp3)
 
-![Maze drowing](https://lh3.googleusercontent.com/proxy/RJ3zC88Eh6KXAQ1FMgJFbE_vvkXbq1wy0Qux7QJQB0yyfAiWfJO0S6Q7Pu_GcuIlQ-1Niy2Rl4I6_Md-0dLSqU8Dqo-cfLgJjxu3WDqDP7X4Z4_c6vfgg0bjFr9FVGVdnaABqqI6zu6E)
+![Maze drowing](https://lh3.googleusercontent.com/proxy/-qi_-HESCn5W2UuxdVoTTSYWLTgTn_Mx1HQwtSZ-qQfvv86F8GFWFFvo2hfLn5NWqE4RjfWLHuMPG1oJpsREsGm8sHaKayJ5Ig1nY5l-hqwQ0j7-fbFhEYJd6FfNfj1xhoGG1gawrW2o)
 
 _Maze Drowing_
 
