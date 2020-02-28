@@ -1,4 +1,10 @@
-# Xeics Studio
+# Xeics Games
+
+![Logoo](https://user-images.githubusercontent.com/61042419/75548583-efb70a80-5a2d-11ea-8391-5c5ad1343c0a.png)
+
+##  Team Photo
+
+![Team photo](https://user-images.githubusercontent.com/61042419/75548760-50dede00-5a2e-11ea-903b-9f421f58756a.jpeg)
 
 ## Pengo
 
