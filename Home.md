@@ -1,4 +1,4 @@
-# Xeics Games
+# Xeics Games: Pengo
 
 ![Logoo](https://user-images.githubusercontent.com/61042419/75548583-efb70a80-5a2d-11ea-8391-5c5ad1343c0a.png)
 
