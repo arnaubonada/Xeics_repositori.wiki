@@ -104,3 +104,12 @@ In the case that the player losses, it appears a small box where it says: “PLA
 ![derrota](https://user-images.githubusercontent.com/61042923/75543048-4a963500-5a21-11ea-8144-30d6c5a75455.png)
 
 
+### HUD ANALYSIS
+
+
+![fondo ingame senyalat](https://user-images.githubusercontent.com/61042923/75545528-d068af00-5a26-11ea-958a-2b195aff856e.png)
+
+Red color: Each Pengo represents a number of lives the player have left. Every time you die, one of those Pengos enters the game.
+Yellow color: Contains the information about which act are the player playing, how much rounds the player has passed.
+Green color: Sega's logo.
+White color: number of SNO-BEES that can revive after dying.
