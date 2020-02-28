@@ -1,4 +1,4 @@
-Design
+
 
 ## Gameplay
 In this game, the player controls a penguin called Pengo. the controls are simple, a 4 position joystick and a button, using the joystick you can go up, down, to the left and to the right, and pressing the button, you can break ice blocks or you can move them.
