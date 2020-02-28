@@ -107,7 +107,7 @@ In the case that the player losses, it appears a small box where it says: “PLA
 ### HUD ANALYSIS
 
 
-![fondo ingame senyalat](https://user-images.githubusercontent.com/61042923/75545528-d068af00-5a26-11ea-958a-2b195aff856e.png)
+![fondo ingame seny](https://user-images.githubusercontent.com/61042923/75546219-651fdc80-5a28-11ea-99e9-2c82c02a0c7a.png)
 
 Red color: Each Pengo represents a number of lives the player have left. Every time you die, one of those Pengos enters the game.
 Yellow color: Contains the information about which act are the player playing, how much rounds the player has passed.
