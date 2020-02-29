@@ -41,17 +41,17 @@ _Name Entery screen_
 
 ## Game Sound Effects
 
-![Pengo(left) and snow_bee(right)](https://apps.ivancerra.com/images/pengios/pic01.jpg)
+![Pengo (left) and Snow-bee (right)](https://apps.ivancerra.com/images/pengios/pic01.jpg)
 
-_Pengo(left), Snow_Bee(right) and ice blocks_
+_Pengo (left), Snow-Bee (right) and ice blocks_
 
 Sound effects in relation with Snow_Bees:
-* When [touching a Snow_Bee](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Touch%20Snow-Bee.mp3)
-* When a [Snow_Bee gets stunned](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Stunned.mp3)
-* When you [squash a Snow_Bee](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Squashed.mp3)
-* When a [Snow_Bee spawns](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Spawning.mp3)
-* When a [Snow_Bee egg is destroyed](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Egg%20Destroyed.mp3)
-* When there is only [one Snow_Bee left](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/One%20Snow-Bee%20Left.mp3)
+* When [touching a Snow-Bee](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Touch%20Snow-Bee.mp3)
+* When a [Snow-Bee gets stunned](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Stunned.mp3)
+* When you [squash a Snow-Bee](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Squashed.mp3)
+* When a [Snow-Bee spawns](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Spawning.mp3)
+* When a [Snow-Bee egg is destroyed](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Egg%20Destroyed.mp3)
+* When there is only [one Snow-Bee left](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/One%20Snow-Bee%20Left.mp3)
 
 Sound effects in relation with the blocks:
 * When the 3 [diamond blocks are linked up](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Diamond%20Blocks%20Lined%20Up.mp3)
@@ -61,6 +61,6 @@ Sound effects in relation with the blocks:
 
 Other sound effects:
 * When you [push the outside walls](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Push%20Outside%20Walls.mp3)
-* When you [get time bonus ](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Time%20Bonus%20-%20Extend.mp3)
+* When you [get time bonus](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Time%20Bonus%20-%20Extend.mp3)
 * If you [miss the act](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Miss.mp3)
 * Introducing a new [credit](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Credit%20Sound.mp3)
