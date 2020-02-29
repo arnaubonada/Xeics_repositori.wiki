@@ -1,6 +1,8 @@
 ## Narrative structure
 There's not a long background storyline in Pengo, but there are some interesting points to know. The player controls a red penguin called Pengo that resides in the Antartic. The game takes place in a maze made of ice blocks, where Pengo crushes shapeless Sno-Bees by sliding blocks into them. 
 
+## Analysis of each act
+### Act 1
 
 ## Gameplay
 In this game, the player controls a penguin called Pengo. the controls are simple, a 4 position joystick and a button, using the joystick you can go up, down, to the left and to the right, and pressing the button, you can break ice blocks or you can move them.
