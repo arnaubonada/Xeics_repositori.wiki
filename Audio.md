@@ -11,7 +11,7 @@ There where 2 versions of the origial theme on the first arcade game, the first 
 * [Popcorn(faster)](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Main%20BGM%20(Popcorn)%20-%20Faster.mp3)
 
 Later, the second version has a different game main theme:
-* [original music](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Main%20BGM%20(Alternate).mp3)
+* [Original music](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Main%20BGM%20(Alternate).mp3)
 
 At the start of a new act:
 * [Act start](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Act%20Start.mp3)
