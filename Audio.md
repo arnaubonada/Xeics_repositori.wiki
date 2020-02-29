@@ -45,7 +45,7 @@ _Name Entery screen_
 
 _Pengo (left), Snow-Bee (right) and ice blocks_
 
-Sound effects in relation with Snow_Bees:
+Sound effects in relation with Snow-Bees:
 * When [touching a Snow-Bee](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Touch%20Snow-Bee.mp3)
 * When a [Snow-Bee gets stunned](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Stunned.mp3)
 * When you [squash a Snow-Bee](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Snow-Bee%20Squashed.mp3)
