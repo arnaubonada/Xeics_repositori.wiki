@@ -7,8 +7,8 @@ There are two versions of the arcade game, each with different music. The first 
 **Main theme:** 
 There where 2 versions of the origial theme on the first arcade game, the first one uses:
 * [Popcorn](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Main%20BGM%20(Popcorn).mp3)
-* [Popcorn(fast)](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Main%20BGM%20(Popcorn)%20-%20Fast.mp3)
-* [Popcorn(faster)](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Main%20BGM%20(Popcorn)%20-%20Faster.mp3)
+* [Popcorn (fast)](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Main%20BGM%20(Popcorn)%20-%20Fast.mp3)
+* [Popcorn (faster)](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Main%20BGM%20(Popcorn)%20-%20Faster.mp3)
 
 Later, the second version has a different game main theme:
 * [Original music](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20MUSIC/Main%20BGM%20(Alternate).mp3)
