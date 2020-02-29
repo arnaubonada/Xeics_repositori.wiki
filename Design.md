@@ -2,7 +2,11 @@
 There's not a long background storyline in Pengo, but there are some interesting points to know. The player controls a red penguin called Pengo that resides in the Antartic. The game takes place in a maze made of ice blocks, where Pengo crushes shapeless Sno-Bees by sliding blocks into them. 
 
 ## Analysis of each act
-### Act 1
+- *Act 1 and 2* have 6 green Sno-Bees and start with 3 in screen.
+- *Act 3 to 7* have 8 Sno-Bees, but from act 5 the game will start with 4 Sno-Bees in screen instead of 3.
+- *Act 8 to 11* have 10 Sno-Bees.
+- *Act 12 to 16* have 12 Sno-Bees.
+- Each act increases Sno-Bees speed.
 
 ## Gameplay
 In this game, the player controls a penguin called Pengo. the controls are simple, a 4 position joystick and a button, using the joystick you can go up, down, to the left and to the right, and pressing the button, you can break ice blocks or you can move them.
