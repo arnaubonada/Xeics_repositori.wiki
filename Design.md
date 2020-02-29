@@ -1,3 +1,5 @@
+## Narrative structure
+There's not a long background storyline in Pengo, but there are some interesting points to know. The player controls a red penguin called Pengo that resides in the Antartic. The game takes place in a maze made of ice blocks, where Pengo crushes shapeless Sno-Bees by sliding blocks into them. 
 
 
 ## Gameplay
@@ -23,6 +25,7 @@ _Lined up diamonds_
 
 To get extra points, the player can line up all diamond blocks or kill all Sno-Bees in less than 60 seconds. If you choose to align all diamonds blocks, you will also stun all Sno-Bees in the screen and you will also break all Sno-Bees eggs. Whenever you destroy, more than one Sno-Bee with just one block, you will get extra points.
 
+#
 
 |Seconds | Points|
 |--------|------:|
