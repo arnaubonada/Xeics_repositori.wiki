@@ -40,6 +40,6 @@ To get extra points, the player can line up all diamond blocks or kill all Sno-B
 If only left one Sno-Bee in screen, after 12 seconds, if you don’t kill him, it will run away. 
 
 ## Controls
-As we mentioned, Pengo's controls are easy, there is only a joystick and a button.
+As we mentioned, Pengo controls are easy, there is only a joystick and a button.
 - Joystick: Move up, down, to the left and to the right.
 - Button: Do an action. Ex: move blocks, hit the wall or break blocks.
