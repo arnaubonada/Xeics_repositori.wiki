@@ -109,7 +109,7 @@ In the case that the player losses, it appears a small box where it says: “PLA
 
 ![fondo ingame seny](https://user-images.githubusercontent.com/61042923/75546219-651fdc80-5a28-11ea-99e9-2c82c02a0c7a.png)
 
-Red color: Each Pengo represents a number of lives the player have left. Every time you die, one of those Pengos enters the game.
-Yellow color: Contains the information about which act are the player playing, how much rounds the player has passed.
+- Red color: Each Pengo represents a number of lives the player have left. Every time you die, one of those Pengos enters the game.
+- Yellow color: Contains the information about which act are the player playing, how much rounds the player has passed.
 Green color: Sega's logo.
-White color: number of SNO-BEES that can revive after dying.
+- White color: number of SNO-BEES that can revive after dying.
