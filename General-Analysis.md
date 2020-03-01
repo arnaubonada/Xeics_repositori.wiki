@@ -64,6 +64,6 @@ A handful of Pengo clones also came out in the early 1980’s, such as Pengi for
 
 The only official sequel to Pengo is Pepenga Pengo created by Atari in 1995. And two updated versions of the original, including a 3D version were released in the 2000’s
 
-![Papenga pengo](https://lh3.googleusercontent.com/proxy/EO6frcVlSR7oGGLwqKIvvEpvpMSTTexQXGJEneFVHdKG5buc1gIRVG6QtgHii7bGaOA8t1tBkxCWszKtfy9eflsd9OWhT2HbScZ5ZO1dnAG5QSN29qT7Aax6ROByjqy9SKFTKyYj)
+![hqdefault](https://user-images.githubusercontent.com/61042419/75635039-29953600-5c13-11ea-8866-9bf1afbcb7eb.jpg)
 
 _Pepenga Pengo screenshot_
