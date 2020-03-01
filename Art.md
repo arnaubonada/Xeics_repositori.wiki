@@ -25,3 +25,4 @@ Inside *Miscellaneous* we can find the sprite sheet of all the other diverse spr
 [Click here](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20SPRITES/Pengo%20-%20Miscellaneous.png) to see the *Miscellaneous* sprites.
 
 ## Level art
+In Pengo, all the levels are really similar in the gameplay, and the same happens with art. There are just some differences between each level, for example, the form of the maze it's different, and the color of Snow-Bees changes.
