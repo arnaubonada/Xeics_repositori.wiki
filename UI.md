@@ -104,6 +104,8 @@ In the case that the player losses, it appears a small box where it says: “PLA
 ![derrota](https://user-images.githubusercontent.com/61042923/75543048-4a963500-5a21-11ea-8144-30d6c5a75455.png)
 
 When the player is playing, the player have the possibility of press the option "menu", and a menu appears. That menu offers the player six options: to coninue or exit game, change the graphics, disable the music and the sounds and changing the lighting.
+
+
 ![menu pausa](https://user-images.githubusercontent.com/61042923/75634013-1762ca00-5c0a-11ea-9378-ccd8d6542f25.png)
 
 Finally, when the player put the three ice eggs together, the main map changes from blue to golden.
