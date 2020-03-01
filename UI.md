@@ -43,7 +43,7 @@ After that, there is a video that, in an icy landscape (set to the Antartic) wit
 
 ![fondo neu](https://user-images.githubusercontent.com/61042923/75542425-1a9a6200-5a20-11ea-85da-ec420a55d079.png)
 
-
+![3 5_cels de la neu](https://user-images.githubusercontent.com/61042923/75633885-3f056280-5c09-11ea-9839-4c2d167a23b1.png)
 
 
 Just after that video, the main menu shows up. It is very similar than the first screen in the game, but it have some differences in the middle part, and in the logo, that it had changed to a smaller white “SEGA” followed by the year “1982”. 
