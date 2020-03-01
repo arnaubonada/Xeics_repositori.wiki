@@ -1,5 +1,3 @@
-# Audio
-
 ## Game music
 
 There are two versions of the arcade game, each with different music. The first uses "Popcorn" as the theme and the second has original music.
