@@ -8,6 +8,8 @@ There's not a long background storyline in Pengo, but there are some interesting
 - **Act 12 to 16** have 12 Sno-Bees.
 - Each act increases Sno-Bees speed.
 
+The highest score is 655,350. Beyond that, scoreboard starts again from 0.
+
 ## Gameplay
 In this game, the player controls a penguin called Pengo. the controls are simple, a 4 position joystick and a button, using the joystick you can go up, down, to the left and to the right, and pressing the button, you can break ice blocks or you can move them.
 This game have 16 acts, and if you pass the last act, the game will return to the act 1 but you will keep the score. As you pass the acts, the enemies, called Sno-Bees, will change their color and they will become fastest. There are Sno-Bees’ eggs that are hidden in the ice blocks and they will hatch at any time.
