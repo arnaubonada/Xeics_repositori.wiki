@@ -104,6 +104,8 @@ In the case that the player losses, it appears a small box where it says: “PLA
 ![derrota](https://user-images.githubusercontent.com/61042923/75543048-4a963500-5a21-11ea-8144-30d6c5a75455.png)
 
 
+
+
 ### HUD ANALYSIS
 
 
@@ -113,3 +115,10 @@ In the case that the player losses, it appears a small box where it says: “PLA
 - Yellow color: Contains the information about which act are the player playing, how much rounds the player has passed.
 Green color: Sega's logo.
 - White color: number of SNO-BEES that can revive after dying.
+
+
+# NAVIGATION MAP
+
+Finally, in the next image there is a navigation map about all the options that the game offers.
+
+![tot](https://user-images.githubusercontent.com/61042923/75633825-c8686500-5c08-11ea-882b-0bc3df4a92b7.png)
