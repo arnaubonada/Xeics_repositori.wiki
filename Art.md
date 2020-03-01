@@ -3,6 +3,25 @@ Pengo is a [pixel art](https://en.wikipedia.org/wiki/Pixel_art) game. It has a q
 There's not a deep art mood in Pengo, but maybe his art is kind of humoristic, and it has the only purpose of entertainment, since its characters and its background storyline prove it. 
 
 ## Sprites
-s
+We have separated all sprite sheets of the game in four parts:
+### Characters
+Inside *Characters* we can find the sprite sheet of all the characters in Pengo. Basically, Pengo and Snow-Bees in different colors.
+
+Click here to see the *Characters* sprites.
+
+### Playfield & blocks
+Inside *Playfield & blocks* we can find the sprite sheet of all the blocks and backgrounds of Pengo (it includes the screen when the player aligns all the diamond blocks).
+
+Click here to see the *Playfield & blocks* sprites.
+
+### Intro
+Inside *Intro* we can find the sprite sheet of all the sequences in the intro of Pengo, which appears at the start of the game.  
+
+Click here to see the *Intro* sprites.
+
+### Miscellaneous
+Inside *Miscellaneous* we can find the sprite sheet of all the other diverse sprites that appear in the game, for example, the typography, Pengo's logo or mixed blocks.
+
+Click here to see the *Miscellaneous* sprites.
 
 ## Level art
