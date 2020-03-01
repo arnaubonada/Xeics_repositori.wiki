@@ -8,8 +8,6 @@ There's not a long background storyline in Pengo, but there are some interesting
 - **Act 12 to 16** have 12 Sno-Bees.
 - Each act increases Sno-Bees speed.
 
-The highest score is 655,350. Beyond that, scoreboard starts again from 0.
-
 ## Gameplay
 In this game, the player controls a penguin called Pengo. the controls are simple, a 4 position joystick and a button, using the joystick you can go up, down, to the left and to the right, and pressing the button, you can break ice blocks or you can move them.
 This game have 16 acts, and if you pass the last act, the game will return to the act 1 but you will keep the score. As you pass the acts, the enemies, called Sno-Bees, will change their color and they will become fastest. There are Sno-Bees’ eggs that are hidden in the ice blocks and they will hatch at any time.
@@ -31,9 +29,11 @@ If you want to move an ice block, you must press the button when you are in fron
 
 _Lined up diamonds_
 
-To get extra points, the player can line up all diamond blocks or kill all Sno-Bees in less than 60 seconds. If you choose to align all diamonds blocks, you will also stun all Sno-Bees in the screen and you will also break all Sno-Bees eggs. Whenever you destroy, more than one Sno-Bee with just one block, you will get extra points.
+To get extra points, the player can line up all diamond blocks or kill all Sno-Bees in less than 60 seconds. If you choose to align all diamonds blocks, you will get 10000 extra points, you will also stun all Sno-Bees in the screen and you will break all Sno-Bees eggs. Whenever you destroy, more than one Sno-Bee with just one block, you will get extra points.
 
 #
+
+When you finish a level the bonus points are added to the scoreboard. This points are determined by the time the player takes to finish it. 
 
 |Seconds | Points|
 |--------|------:|
@@ -44,6 +44,7 @@ To get extra points, the player can line up all diamond blocks or kill all Sno-B
 |From 50 to 59 | 10|
 |60 and over | No bonus|
 
+The highest score is 655,350. Beyond that, scoreboard starts again from 0.
 
 If only left one Sno-Bee in screen, after 12 seconds, if you don’t kill him, it will run away. 
 
