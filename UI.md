@@ -37,7 +37,7 @@ Suddenly, the main character, PENGO, and some SNO-BEES appears and write a big a
 
 
 
-After that, there is a video that, in an icy landscape (set to the Antartic) with a sky that’s always changing his colors in a low saturation spectrum of colors, Pengo and his friends are slipping away from the SNO-BEES.
+After that, there is a video which, in an icy landscape (set to the Antartic) with a sky that’s always changing his colours in a low saturation spectrum of colors, Pengo and his friends are slipping away from the SNO-BEES.
 
 
 
@@ -46,8 +46,8 @@ After that, there is a video that, in an icy landscape (set to the Antartic) wit
 ![3 5_cels de la neu](https://user-images.githubusercontent.com/61042923/75633885-3f056280-5c09-11ea-9839-4c2d167a23b1.png)
 
 
-Just after that video, the main menu shows up. It is very similar than the first screen in the game, but it have some differences in the middle part, and in the logo, that it had changed to a smaller white “SEGA” followed by the year “1982”. 
-The middle part is composed by five different lines that includes: a green “P U S H”, a “START BUTTON” which letter N is being bounced by Pengo like a Basket ball, a yellow “1 PLAYER ONLY”, an information about player’s credits and finally a yellow “BONUS FOR 30000 PTS.”.
+Just after that video, the main menu shows up. It is very similar at the first screen in the game, but it have some differences in the middle part. Also in the logo, that it had changed to a smaller white “SEGA” followed by the year “1982”. 
+The middle part is composed by five different lines that includes: a green “P U S H”, a “START BUTTON”, which letter N is being bounced by Pengo like a Basket ball, a yellow “1 PLAYER ONLY”, an information about player’s credits and finally a yellow “BONUS FOR 30000 PTS.”.
 
 
 ![start](https://user-images.githubusercontent.com/61042923/75542547-56352c00-5a20-11ea-936d-f2a0c2529c1e.png)
@@ -65,7 +65,7 @@ And the last part; on the other part of the screen, there is a box that is fille
 ![fondo ous](https://user-images.githubusercontent.com/61042923/75542702-9b595e00-5a20-11ea-9003-c36c802f2673.png)
 
 
-In the part where are the eggs, a series of paths are formed (where Pengo can moves), and then Pengo appears. Finally, three of the eggs are converted to ice blocks and from another three eggs, three bees are born.
+In the part where are the eggs, a series of paths are formed (where Pengo can moves), and then Pengo appears. Finally, three of those eggs are converted to ice blocks and from another three eggs, three SNOO-BEES are born.
 
 
 
@@ -117,7 +117,7 @@ Finally, when the player put the three ice eggs together, the main map changes f
 
 ![fondo ingame seny](https://user-images.githubusercontent.com/61042923/75546219-651fdc80-5a28-11ea-99e9-2c82c02a0c7a.png)
 
-- Red color: Each Pengo represents a number of lives the player have left. Every time you die, one of those Pengos enters the game.
+- Red color: Each Pengo represents a number of the quantity of lives the player have left. Every time you die, one of those Pengos enters the game replacing the death Pengo.
 - Yellow color: Contains the information about which act are the player playing, how much rounds the player has passed.
 Green color: Sega's logo.
 - White color: number of SNO-BEES that can revive after dying.
