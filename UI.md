@@ -1,6 +1,5 @@
-# UI
-## WORKFLOW
-**STARTING SCREENS:**
+## Workflow
+**Starting screens:**
 
 When the player enters the game, the first screen it can see is a video firstly composed by the SEGA logo and a bit of information about the game. At the top, it appears the actual and the highest score. At the middle of the screen there is some information about the game: the title "PENGO", the objective of the game “SQUASH THE SNO-BEES”, and the main components that the game includes; “ICE BLOCK” and “DIAMOND BLOCK”.
 Suddenly, the main character, PENGO, and some SNO-BEES appears and write a big and green “PENGO” in replacement the objective of the game.
@@ -56,7 +55,7 @@ The middle part is composed by five different lines that includes: a green “P 
 
 When start button is pressed…
 
-**IN GAME SCREENS:**
+**In game screens:**
 Before starting to play, it appears the creation of the map with a short video. All the video is composed by three parts. At the top, there are the same that in the previous screens; the Highest Score and the score of the players. But, it has been added three Pengo on the left that each penguin represents a life.
 On the bottom, there are the information about the act what is being played and the “SEGA” logo.
 And the last part; on the other part of the screen, there is a box that is filled by blue SNO-BEE eggs.
@@ -112,7 +111,7 @@ Finally, when the player put the three ice eggs together, the main map changes f
 ![3diamants](https://user-images.githubusercontent.com/61042923/75634048-6e689f00-5c0a-11ea-9c90-e4ade61047fc.png)
 
 
-### HUD ANALYSIS
+## HUD analysis
 
 
 ![fondo ingame seny](https://user-images.githubusercontent.com/61042923/75546219-651fdc80-5a28-11ea-99e9-2c82c02a0c7a.png)
@@ -122,9 +121,17 @@ Finally, when the player put the three ice eggs together, the main map changes f
 Green color: Sega's logo.
 - White color: number of SNO-BEES that can revive after dying.
 
+## Spritesheet of UI elements
+There are some sprites of the ingame UI of Pengo. These sprites represent all the elements of the UI: bars, icons, logo, typos, numbers... As these elements are mixed we called them *Miscellaneous*. There are as well sprites of the backgrounds, bars and blocks, that they can also be part of UI, as well as the scenes of the Intro.
 
-# NAVIGATION MAP
+[Click here](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20SPRITES/Pengo%20-%20Miscellaneous.png) to see *Miscellaneous* sprites.
 
+[Click here](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20SPRITES/Pengo%20-%20Playfield%20%26%20Blocks.png) to see *Playfield & Blocks* sprites.
+
+[Click here](https://github.com/arnaubonada/Xeics_repositori/blob/master/PENGO%20SPRITES/Pengo%20-%20Intro.png) to see *Intro* sprites.
+
+
+## Navigation map
 Finally, in the next image there is a navigation map about all the options that the game offers.
 
 ![tot](https://user-images.githubusercontent.com/61042923/75633825-c8686500-5c08-11ea-882b-0bc3df4a92b7.png)
