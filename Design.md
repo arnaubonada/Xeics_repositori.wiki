@@ -1,5 +1,5 @@
 ## Narrative structure
-There's not a long background storyline in Pengo, but there are some interesting points to know. The player controls a red penguin called Pengo that resides in the Antartic. The game takes place in a maze made of ice blocks, where Pengo crushes shapeless Sno-Bees by sliding blocks into them. 
+There's not a long background storyline in Pengo, but there are some interesting points to know. The player controls a red penguin with green beak and limbs called Pengo that resides in the Antartic. The game takes place in a maze made of ice blocks, where Pengo crushes shapeless Sno-Bees by sliding blocks into them. 
 
 ## Analysis of each act
 - **Act 1 and 2** have 6 green Sno-Bees and start with 3 in screen.
