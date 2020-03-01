@@ -3,7 +3,7 @@ Pengo is a [pixel art](https://en.wikipedia.org/wiki/Pixel_art) game. It has a q
 There's not a deep art mood in Pengo, but maybe his art is kind of humoristic, and it has the only purpose of entertainment, since its characters and its background storyline prove it. 
 
 ## Sprites
-We have separated all sprite sheets of Pengo's game in four parts:
+We have separated all sprite sheets of Pengo's game in four sections:
 ### Characters
 Inside *Characters* we can find the sprite sheet of all the characters in Pengo. Basically, Pengo and Snow-Bees in different colors.
 
