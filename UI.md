@@ -2,7 +2,7 @@
 ## WORKFLOW
 **STARTING SCREENS:**
 
-When the player enters the game, the first screen it can see is a video firstly composed by the SEGA logo and a bit of information about the game. At the top, it appears the actual score and the highest score. At the middle of the screen there is some information about the game: the title PENGO, the objective of the game “SQUASH THE SNO-BEES”,  and the main components that the game includes; “ICE BLOCK” and “DIAMOND BLOCK”.
+When the player enters the game, the first screen it can see is a video firstly composed by the SEGA logo and a bit of information about the game. At the top, it appears the actual and the highest score. At the middle of the screen there is some information about the game: the title "PENGO", the objective of the game “SQUASH THE SNO-BEES”, and the main components that the game includes; “ICE BLOCK” and “DIAMOND BLOCK”.
 Suddenly, the main character, PENGO, and some SNO-BEES appears and write a big and green “PENGO” in replacement the objective of the game.
 
 ![pantalla principal pengo](https://user-images.githubusercontent.com/61042923/75476827-92727900-599b-11ea-9132-68d77c0b566e.png)
